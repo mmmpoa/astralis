@@ -7,4 +7,3 @@ def lex(fl: str):
         print(data)
 
 
-lex()
